@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A field guide to the word PLAY: its meanings, voices, word forms and playful possibilities.">
+<title>PLAY — A Field Guide to Play</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f6f0e5;--ink:#25251f;--muted:#706f65;--orange:#e96e48;--blue:#8ebac0;--yellow:#f0ca62;--line:#d9d0c1;--green:#a9b88c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "DM Sans",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(980px,calc(100% - 44px));margin:auto}
+header{border-bottom:1px solid var(--line);background:#f6f0e5ed;position:sticky;top:0;z-index:5;backdrop-filter:blur(8px)}
+nav{height:64px;display:flex;align-items:center;justify-content:space-between}.brand{font:700 1.2rem "Fraunces";letter-spacing:.5px}.brand span{color:var(--orange)}
+.links{display:flex;gap:22px;font:500 .78rem "DM Mono";text-transform:uppercase;letter-spacing:1px;color:var(--muted)}.links a:hover{color:var(--orange)}
+.kicker{font:500 .72rem "DM Mono";letter-spacing:1.6px;text-transform:uppercase;color:var(--orange)}
+.hero{padding:75px 0 70px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;min-height:470px}
+h1{font:700 clamp(5rem,12vw,8.5rem)/.86 "Fraunces";letter-spacing:-6px;margin:17px 0 22px}
+.lead{font-size:1.12rem;color:var(--muted);max-width:510px}.button{display:inline-block;background:var(--ink);color:var(--paper);padding:10px 17px;border-radius:3px;margin-top:18px;font:500 .8rem "DM Mono"}
+.art{height:300px;position:relative;display:grid;place-items:center}
+.sun{width:205px;height:205px;border-radius:50%;background:var(--yellow);position:absolute;box-shadow:17px 16px 0 var(--orange);display:grid;place-items:center;transform:rotate(-8deg)}
+.sun:before{content:"";position:absolute;width:240px;height:240px;border:1.5px dashed var(--ink);border-radius:50%}
+.sun b{font:700 3.6rem "Fraunces";transform:rotate(8deg)}
+.note{position:absolute;background:var(--blue);padding:8px 13px;font:500 .75rem "DM Mono";transform:rotate(7deg);right:0;top:35px}
+.note2{position:absolute;background:var(--green);padding:7px 12px;font:500 .75rem "DM Mono";left:0;bottom:30px;transform:rotate(-8deg)}
+section{padding:65px 0;border-top:1px solid var(--line)}h2{font:600 clamp(2.4rem,5vw,3.8rem)/1.05 "Fraunces";letter-spacing:-1px;margin:10px 0 16px}
+.intro{color:var(--muted);max-width:650px}.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.card{padding:20px;background:#fffaf1;border:1px solid var(--line);min-height:190px}.number{font:500 .7rem "DM Mono";color:var(--orange)}h3{font:600 1.35rem "Fraunces";margin:10px 0 6px}.card p{margin:0;color:var(--muted);font-size:.94rem}
+.definition{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:25px}.definition article{border-top:3px solid var(--blue);padding-top:14px}.definition article:nth-child(2){border-color:var(--orange)}
+.timeline{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.pill{border:1px solid var(--line);padding:7px 11px;background:#fffaf1;font:500 .75rem "DM Mono"}
+.quote{background:var(--blue);padding:38px 20px;text-align:center;margin:15px 0}.quote p{font:600 clamp(1.7rem,4vw,2.7rem)/1.2 "Fraunces";max-width:750px;margin:auto}.quote small{display:block;margin-top:10px;font:500 .7rem "DM Mono";text-transform:uppercase;letter-spacing:1px}
+.examples{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:25px}.example{padding:17px 18px;border-left:4px solid var(--orange);background:#fffaf1}.example:nth-child(2n){border-color:var(--blue)}.example b{font:600 1.1rem "Fraunces"}.example p{color:var(--muted);margin:5px 0 0}
+.words{display:flex;flex-wrap:wrap;gap:10px;margin-top:23px}.word{padding:12px 15px;background:var(--yellow);min-width:120px}.word:nth-child(2){background:var(--blue)}.word:nth-child(3){background:var(--green)}.word:nth-child(4){background:#efb39e}.word b{display:block;font:600 1.15rem "Fraunces"}.word span{font-size:.78rem}
+.lab{margin-top:24px;padding:24px;background:#fffaf1;border:1px solid var(--line)}.tiles{display:flex;gap:9px;margin:18px 0}.tile{width:52px;height:55px;display:grid;place-items:center;background:var(--yellow);font:700 1.6rem "Fraunces";border:1px solid #d5b04d}.lab button{border:0;background:var(--ink);color:white;padding:9px 14px;font:500 .75rem "DM Mono";cursor:pointer;margin:4px 5px 4px 0}.lab button:hover{background:var(--orange)}#labmsg{color:var(--muted);min-height:28px}
+.notebook{background:#e8e1d3;padding:25px;max-width:650px;margin-top:22px}.notebook label{display:block;font:500 .72rem "DM Mono";text-transform:uppercase;letter-spacing:1px}.notebook textarea{width:100%;min-height:90px;margin:10px 0;padding:12px;border:1px solid #c9c0b1;background:#fffaf1;color:var(--ink);font:inherit;resize:vertical}.notebook button{background:var(--orange);border:0;padding:10px 14px;color:#fff;font:500 .75rem "DM Mono";cursor:pointer}
+footer{padding:25px 0;border-top:1px solid var(--line);font:500 .72rem "DM Mono";color:var(--muted);display:flex;justify-content:space-between;gap:15px}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding:55px 0}.art{height:250px}.sun{width:170px;height:170px}.sun:before{width:205px;height:205px}.sun b{font-size:3rem}.voices{grid-template-columns:1fr}.definition,.examples{grid-template-columns:1fr}.links{gap:10px;font-size:.66rem}.wrap{width:calc(100% - 30px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Dark neon direction */
+:root{--paper:#090914;--ink:#f7f5ff;--muted:#b7b3ca;--orange:#c084fc;--blue:#55dcff;--yellow:#a78bfa;--line:#ffffff20;--green:#67d8cf}
+body{background:radial-gradient(circle at 78% 8%,#54218a44,transparent 28%),radial-gradient(circle at 8% 52%,#12465a40,transparent 25%),var(--paper);color:var(--ink)}
+header{background:#090914eF;border-bottom:1px solid var(--line)}
+.brand span{color:var(--blue)}.links{color:var(--muted)}.links a:hover{color:var(--blue)}
+.kicker,.number{color:var(--blue)}.hero{min-height:500px}
+h1{color:#f7f5ff;text-shadow:0 0 34px #a855f755}h1 span{color:var(--orange)!important}
+.lead,.intro,.card p,.example p{color:var(--muted)}
+.button{background:linear-gradient(100deg,#8b5cf6,#1689b5);color:white;border-radius:30px}
+.art .sun{background:linear-gradient(135deg,#a855f7,#4f46e5);box-shadow:17px 16px 0 #22c5dd55,0 0 55px #a855f755}
+.art .sun:before{border-color:#55dcff}.art .sun b{color:#fff;text-shadow:0 0 24px #fff8}
+.note{background:#55dcff;color:#07121b}.note2{background:#8b5cf6;color:white}
+section{border-color:var(--line)}
+.card,.example,.lab,.notebook{background:#151528;border:1px solid var(--line);color:var(--ink)}
+.card{border-radius:16px}.card p,.example p{color:var(--muted)}
+.definition article{border-color:var(--blue)}.definition article:nth-child(2){border-color:var(--orange)}
+.timeline .pill{background:#151528;border-color:var(--line);color:var(--muted)}
+.quote{background:linear-gradient(110deg,#51227a,#123f59);color:white}.quote small{color:#d8d2eb}
+.example{border-left-color:var(--orange)}.example:nth-child(2n){border-left-color:var(--blue)}
+.word{background:#30204c;color:#f7f5ff;border:1px solid #b779ff66}
+.word:nth-child(2){background:#123b4b}.word:nth-child(3){background:#173d3a}.word:nth-child(4){background:#4b263d}
+.word span{color:#d1cbe0}
+.lab{border-radius:16px}.lab .intro{color:var(--muted)}
+.tile{background:#39245b;border-color:#a879e9;color:white}
+.lab button{border-radius:20px;background:#30204c;border:1px solid #b779ff66;color:white}
+.lab button:hover{background:#7544ad}#labmsg{color:#9fe8ff}
+.notebook{background:#151528}.notebook textarea{background:#090914;border:1px solid var(--line);color:white}
+.notebook label{color:var(--blue)}.notebook button{border-radius:20px}
+footer{border-color:var(--line);color:var(--muted)}
+
+
+/* Numbered flip cards in THE WORD */
+.word-flip-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:28px 0 30px}
+.word-flip{appearance:none;border:0;padding:0;background:transparent;color:inherit;text-align:left;cursor:pointer;perspective:1000px;min-height:255px}
+.flip-inner{position:relative;display:block;width:100%;height:255px;transform-style:preserve-3d;transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.word-flip.is-flipped .flip-inner{transform:rotateY(180deg)}
+.flip-face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;padding:21px;border:1px solid #ffffff24;border-radius:17px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.flip-front{background:linear-gradient(145deg,#211638,#111a2c);box-shadow:inset 0 0 35px #9b5de522}
+.flip-front:after{content:"";position:absolute;width:135px;height:135px;border:1px solid #55dcff55;border-radius:50%;right:-42px;bottom:-45px;box-shadow:0 0 30px #a855f733}
+.flip-number{font:500 .75rem "DM Mono";color:#55dcff;letter-spacing:2px}
+.flip-label{margin-top:auto;color:#c79bff;font:500 .7rem "DM Mono";letter-spacing:2px}
+.flip-front strong{font:700 clamp(2.4rem,4vw,3.5rem)/1 "Space Grotesk";color:#fff;text-shadow:0 0 22px #a855f788;margin:8px 0 14px}
+.flip-hint{font:500 .72rem "DM Mono";color:#b9b2cc}
+.flip-back{transform:rotateY(180deg);background:linear-gradient(145deg,#17384a,#25163c);border-color:#55dcff66;justify-content:center}
+.flip-back .flip-number{margin-bottom:20px}
+.flip-back strong{font:600 1.35rem "Space Grotesk";color:#fff;margin-bottom:10px}
+.flip-back span:not(.flip-number){color:#d0d5e5;font-size:.9rem;line-height:1.5}
+.flip-back em{font-size:.8rem;color:#79e6ff;margin-top:14px}
+.word-flip:focus-visible{outline:2px solid #55dcff;outline-offset:5px;border-radius:18px}
+.word-origin{border-top:1px solid var(--line);padding-top:22px}
+@media(max-width:850px){.word-flip-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.word-flip-grid{gap:10px}.word-flip,.flip-inner{min-height:225px;height:225px}.flip-face{padding:15px}.flip-back strong{font-size:1.15rem}.flip-back span:not(.flip-number){font-size:.82rem}}
+@media(prefers-reduced-motion:reduce){.flip-inner{transition:none}}
+
+
+.meaning-group{margin:34px 0 42px}
+.meaning-heading{display:flex;align-items:center;gap:15px;margin-bottom:16px}
+.meaning-index{font:500 1.15rem "DM Mono";color:#55dcff;border:1px solid #55dcff66;border-radius:50%;width:43px;height:43px;display:grid;place-items:center;flex:none}
+.meaning-heading h3{font:600 1.15rem "Space Grotesk";letter-spacing:1px;margin:0;color:#f7f5ff}
+.meaning-heading p{margin:3px 0 0;color:#aaa5be;font-size:.86rem}
+.word-flip-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.word-flip{appearance:none;border:0;padding:0;background:transparent;color:inherit;text-align:left;cursor:pointer;perspective:1000px;min-height:250px}
+.flip-inner{position:relative;display:block;width:100%;height:250px;transform-style:preserve-3d;transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.word-flip.is-flipped .flip-inner{transform:rotateY(180deg)}
+.flip-face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;padding:19px;border:1px solid #ffffff24;border-radius:17px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.flip-front{background:linear-gradient(145deg,#211638,#111a2c);box-shadow:inset 0 0 35px #9b5de522}
+.flip-front:after{content:"";position:absolute;width:135px;height:135px;border:1px solid #55dcff55;border-radius:50%;right:-42px;bottom:-45px;box-shadow:0 0 30px #a855f733}
+.flip-number{font:500 .72rem "DM Mono";color:#55dcff;letter-spacing:1.5px}
+.flip-label{margin-top:auto;color:#c79bff;font:500 .68rem "DM Mono";letter-spacing:1.5px}
+.flip-front strong{font:700 clamp(1.65rem,2.6vw,2.45rem)/1.08 "Space Grotesk";color:#fff;text-shadow:0 0 22px #a855f788;margin:9px 0 13px}
+.flip-hint{font:500 .7rem "DM Mono";color:#b9b2cc}
+.flip-back{transform:rotateY(180deg);background:linear-gradient(145deg,#17384a,#25163c);border-color:#55dcff66;justify-content:center}
+.flip-back .flip-number{margin-bottom:16px}
+.flip-back strong{font:600 1.12rem/1.2 "Space Grotesk";color:#fff;margin-bottom:9px}
+.flip-back span:not(.flip-number){color:#d0d5e5;font-size:.82rem;line-height:1.45}
+.flip-back em{font-size:.76rem;line-height:1.4;color:#79e6ff;margin-top:12px}
+.word-flip:focus-visible{outline:2px solid #55dcff;outline-offset:5px;border-radius:18px}
+.word-origin{border-top:1px solid var(--line);padding-top:22px}
+@media(max-width:900px){.word-flip-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.word-flip-grid{gap:10px}.word-flip,.flip-inner{min-height:235px;height:235px}.flip-face{padding:15px}.flip-back strong{font-size:1.05rem}.flip-back span:not(.flip-number){font-size:.78rem}}
+@media(prefers-reduced-motion:reduce){.flip-inner{transition:none}}
+
+
+.emerson-quote{padding:30px 22px;background:linear-gradient(110deg,#10101e,#17112a);border-block:1px solid #ffffff20;text-align:left}
+.quote-inner{width:min(980px,100%);margin:auto;display:flex;align-items:center;gap:22px}
+.quote-portrait{width:88px;height:88px;flex:none;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#5a6680,#171725 68%);border:2px solid #b98aff;color:#fff;font:600 1.5rem "Space Grotesk";box-shadow:0 0 25px #a855f755}
+.quote-copy p{font:600 clamp(1.35rem,3vw,2.1rem)/1.25 "Space Grotesk";margin:0;color:#fff;text-shadow:0 0 20px #a855f744}
+.quote-copy small{display:block;margin-top:8px;font:500 1rem "DM Sans";color:#d7d2e7}
+.quote-copy .quote-tag{display:block;margin-top:12px;color:#a8a2ba;font:500 .68rem "DM Mono";letter-spacing:1.5px}
+.quote-copy .quote-tag b{color:#55dcff;font-weight:500}
+@media(max-width:520px){.quote-inner{gap:14px}.quote-portrait{width:66px;height:66px}.quote-copy small{font-size:.88rem}}
+
+
+/* Alternating quote collection */
+.quote-stack{display:flex;flex-direction:column;gap:0}
+.emerson-quote{padding:30px 22px;background:linear-gradient(110deg,#10101e,#17112a);border-block:1px solid #ffffff20;text-align:left}
+.quote-inner{width:min(980px,100%);margin:auto;display:flex;align-items:center;gap:22px}
+.quote-right .quote-inner{flex-direction:row-reverse}
+.quote-portrait{width:88px;height:88px;flex:none;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#5a6680,#171725 68%);border:2px solid #b98aff;color:#fff;font:600 1.35rem "Space Grotesk";box-shadow:0 0 25px #a855f755}
+.quote-copy{flex:1}
+.quote-copy p{font:600 clamp(1.25rem,2.7vw,2rem)/1.3 "Space Grotesk";margin:0;color:#fff;text-shadow:0 0 20px #a855f744}
+.quote-copy small{display:block;margin-top:8px;font:500 1rem "DM Sans";color:#d7d2e7}
+.quote-copy .quote-tag{display:block;margin-top:10px;color:#a8a2ba;font:500 .68rem "DM Mono";letter-spacing:1.5px}
+.quote-copy .quote-tag b{color:#55dcff;font-weight:500}
+@media(max-width:520px){.emerson-quote{padding:24px 16px}.quote-inner{gap:14px}.quote-portrait{width:62px;height:62px;font-size:1.05rem}.quote-copy p{font-size:1.05rem}.quote-copy small{font-size:.88rem}}
+
+
+/* Interactive word-search puzzle */
+.wordsearch-panel{margin:34px 0 38px;padding:24px;border:1px solid #ffffff24;border-radius:20px;background:linear-gradient(145deg,#141426,#10101d);box-shadow:0 12px 40px #0005}
+.wordsearch-top{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;margin-bottom:20px}
+.wordsearch-top h3{font:600 1.65rem "Space Grotesk";margin:7px 0}
+.wordsearch-top .intro{font-size:.9rem;max-width:620px;margin:0}
+.wordsearch-count{flex:none;text-align:center;padding:10px 14px;border:1px solid #55dcff66;border-radius:13px;background:#102633}
+.wordsearch-count strong{display:block;color:#55dcff;font:700 1.6rem "Space Grotesk"}
+.wordsearch-count span{font:500 .65rem "DM Mono";color:#c6dce4;white-space:nowrap}
+.wordsearch-layout{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:24px;align-items:start}
+.wordsearch-grid-wrap{min-width:0}
+.word-grid{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:4px;max-width:590px;margin:auto;user-select:none;touch-action:pan-y}
+.word-cell{aspect-ratio:1;display:grid;place-items:center;min-width:0;border:1px solid #ffffff18;border-radius:6px;background:#1a1a30;color:#e8e5f4;font:600 clamp(.62rem,1.5vw,.95rem) "DM Mono";cursor:pointer;transition:background .16s,border-color .16s,transform .16s;padding:0}
+.word-cell:hover{border-color:#55dcff;background:#26334a}
+.word-cell.selected{background:#6641a1;border-color:#c49aff;color:white;transform:scale(.96)}
+.word-cell.found{background:#145267;border-color:#55dcff;color:#a8f0ff;box-shadow:inset 0 0 12px #55dcff22}
+.word-cell.found-alt{background:#533477;border-color:#d19cff;color:#fff}
+.wordsearch-side{padding:14px;border:1px solid #ffffff18;border-radius:14px;background:#0c0c18}
+.word-list-title{font:500 .7rem "DM Mono";letter-spacing:1.5px;color:#55dcff;margin-bottom:12px}
+.word-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:9px 5px}
+.word-list li{font:500 .76rem "DM Mono";color:#c6c1d7;letter-spacing:.5px}
+.word-list li.found-word{color:#75e4ff;text-decoration:line-through;text-decoration-thickness:1px}
+.word-list li.found-word:before{content:"✓ ";color:#75e4ff}
+.word-reset{width:100%;margin-top:17px;padding:9px 12px;border:1px solid #a879e966;border-radius:20px;background:#2c1e43;color:#fff;font:500 .72rem "DM Mono";cursor:pointer}
+.word-reset:hover{background:#57377d}
+.word-feedback{font-size:.78rem;color:#aaa5be;line-height:1.45;min-height:38px;margin:12px 0 0}
+@media(max-width:700px){.wordsearch-layout{grid-template-columns:1fr}.wordsearch-side{display:grid;grid-template-columns:1fr;}.word-list{grid-template-columns:repeat(3,1fr)}.wordsearch-panel{padding:16px}.wordsearch-top{gap:10px}.wordsearch-count{padding:7px 9px}}
+@media(max-width:420px){.word-grid{gap:2px}.word-cell{border-radius:4px;font-size:.62rem}.word-list{grid-template-columns:repeat(2,1fr)}}
+
+
+.word-grid{grid-template-columns:repeat(10,minmax(0,1fr));max-width:520px;gap:5px}
+.word-cell{font-size:clamp(.78rem,1.8vw,1rem);border-radius:7px}
+@media(max-width:700px){.word-grid{gap:3px}.word-cell{font-size:.78rem}}
+
+
+/* Etymology process lane */
+.history-title{font:600 clamp(2.4rem,5vw,3.8rem)/1.05 "Fraunces";letter-spacing:-1px;color:#f7f5ff;margin:10px 0 16px}
+.history-intro{max-width:760px;margin-bottom:26px}
+.process-lane{position:relative;margin:28px 0 22px;padding-left:34px;display:grid;gap:0}
+.process-lane:before{content:"";position:absolute;left:13px;top:14px;bottom:18px;width:2px;background:linear-gradient(180deg,#55dcff,#a855f7 55%,#55dcff);box-shadow:0 0 14px #55dcff66}
+.process-step{position:relative;padding:0 0 25px 20px}
+.process-step:last-child{padding-bottom:4px}
+.process-dot{position:absolute;left:-34px;top:0;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#111a2b;border:1px solid #55dcff;color:#75e8ff;font:600 .68rem "DM Mono";box-shadow:0 0 16px #55dcff44}
+.process-period{font:500 .68rem "DM Mono";letter-spacing:1.5px;color:#55dcff;margin:2px 0 5px}
+.process-step h4{font:600 1.08rem "Space Grotesk";color:#f3eaff;margin:0 0 6px}
+.process-step p{font-size:.88rem;line-height:1.6;color:#bcb7ce;margin:0;max-width:820px}
+.history-note{border-left:2px solid #a879e9;padding:10px 14px;margin:18px 0;color:#d0c8e0;background:#171329;font-size:.84rem;line-height:1.55}
+.history-source{font-size:.78rem!important;margin-top:16px}
+.history-source a,.history-note a{color:#70e4ff}
+@media(min-width:850px){.process-step p{max-width:900px}}
+\n
+/* Make RESET clearly distinct from the word-building affixes */
+.lab button#reset{
+  background:linear-gradient(135deg,#a33d63,#6f285e);
+  border:1px solid #ff8fb8;
+  color:#fff;
+  border-radius:8px;
+  padding:10px 18px;
+  font-weight:700;
+  letter-spacing:1.2px;
+  box-shadow:0 0 16px #f05b9a33;
+  text-transform:uppercase;
+}
+.lab button#reset:hover{
+  background:linear-gradient(135deg,#c64d78,#8d3477);
+  box-shadow:0 0 22px #f05b9a66;
+  transform:translateY(-1px);
+}
+
+
+/* History yes/no quiz */
+footer.wrap{display:flex;justify-content:center;text-align:center}
+footer.wrap a{display:inline-block;margin:0 auto}
+.history-quiz{max-width:820px;margin:28px auto 0;display:grid;gap:14px}
+.quiz-question{padding:22px;border:1px solid #ffffff25;border-radius:15px;background:linear-gradient(145deg,#171528,#10101d)}
+.quiz-number{font:500 .7rem "DM Mono";letter-spacing:1.6px;color:#55dcff}
+.quiz-question h3{font:600 clamp(1.05rem,2vw,1.3rem) "Space Grotesk";color:#f7f5ff;margin:12px 0 18px}
+.quiz-actions{display:flex;gap:10px}
+.quiz-answer{min-width:100px;padding:10px 22px;border:1px solid #55dcff77;border-radius:24px;background:#102b3a;color:#a8edff;font:700 .8rem "DM Mono";letter-spacing:1px;cursor:pointer;transition:.18s}
+.quiz-answer:hover:not(:disabled){background:#174d62;box-shadow:0 0 15px #55dcff33}
+.quiz-answer:disabled{opacity:.72;cursor:default}
+.quiz-answer.correct-choice{background:#145b4c;border-color:#65e3b5;color:#d4fff0}
+.quiz-answer.wrong-choice{background:#642d4b;border-color:#ff8db8;color:#ffe1ed}
+.quiz-feedback{min-height:20px;margin:12px 0 0;color:#b9b3ca;font-size:.86rem}
+.quiz-result{padding:15px;border:1px solid #a879e966;border-radius:12px;background:#211638;color:#fff;text-align:center;font:600 1rem "Space Grotesk"}
+.quiz-restart{justify-self:center;padding:10px 22px;border:1px solid #ff8fb8;border-radius:8px;background:linear-gradient(135deg,#a33d63,#6f285e);color:#fff;font:700 .75rem "DM Mono";letter-spacing:1.2px;cursor:pointer}
+.quiz-restart:hover{background:linear-gradient(135deg,#c64d78,#8d3477);box-shadow:0 0 18px #f05b9a55}
+@media(max-width:520px){.quiz-question{padding:17px}.quiz-answer{min-width:0;flex:1}}
+
+
+/* Quiz controls styled consistently with the word-search game */
+.history-quiz{max-width:820px;margin:28px auto 0;display:grid;gap:14px}
+.quiz-question{position:relative;padding:22px;border:1px solid #ffffff25;border-radius:15px;background:linear-gradient(145deg,#171528,#10101d)}
+.quiz-number{font:500 .7rem "DM Mono";letter-spacing:1.6px;color:#55dcff}
+.quiz-question h3{font:600 clamp(1.05rem,2vw,1.3rem) "Space Grotesk";color:#f7f5ff;margin:12px 0 18px}
+.quiz-actions{display:flex;gap:10px}
+.quiz-answer{min-width:100px;padding:10px 22px;border:1px solid #55dcff77;border-radius:24px;background:#102b3a;color:#a8edff;font:700 .8rem "DM Mono";letter-spacing:1px;cursor:pointer;transition:.18s}
+.quiz-answer:hover:not(:disabled){background:#174d62;box-shadow:0 0 15px #55dcff33}
+.quiz-answer:disabled{opacity:1;cursor:default}
+.quiz-answer.correct-choice{background:#145b4c;border-color:#65e3b5;color:#d4fff0;box-shadow:0 0 14px #65e3b533}
+.quiz-answer.wrong-choice{background:#642d4b;border-color:#ff8db8;color:#ffe1ed}
+.quiz-feedback{min-height:20px;margin:12px 0 0;color:#b9b3ca;font-size:.86rem}
+.quiz-bottom{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.quiz-result{display:flex;align-items:center;gap:8px;padding:10px 15px;border:1px solid #55dcff66;border-radius:13px;background:#102633;color:#c6eefa;font:500 .72rem "DM Mono"}
+.quiz-result strong{color:#55dcff;font:700 1.45rem "Space Grotesk"}
+.quiz-restart{padding:9px 16px;border:1px solid #a879e966;border-radius:20px;background:#2c1e43;color:#fff;font:500 .72rem "DM Mono";cursor:pointer}
+.quiz-restart:hover{background:#57377d;box-shadow:0 0 16px #a879e944}
+
+
+/* Voices: nine illustrative perspectives */
+.voices-expanded{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+.voice-card{display:flex;flex-direction:column;min-height:245px}
+.voice-card p{line-height:1.55;flex:1}
+.voice-person{display:flex;align-items:center;gap:10px;margin-top:18px;padding-top:13px;border-top:1px solid #ffffff20}
+.voice-avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#673d91,#16495b);border:1px solid #8e6bc2;color:#fff;font:600 1rem "Space Grotesk"}
+.voice-person strong,.voice-person small{display:block}
+.voice-person strong{color:#f7f5ff;font:600 .88rem "Space Grotesk"}
+.voice-person small{color:#aaa5be;font-size:.73rem;margin-top:2px}
+@media(max-width:850px){.voices-expanded{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.voices-expanded{grid-template-columns:1fr}}
+
+
+/* PLAY word-family challenge */
+.word-family-game{margin:28px 0;padding:24px;border:1px solid #a879e955;border-radius:18px;background:linear-gradient(145deg,#19142b,#101522);box-shadow:0 12px 35px #0002}
+.word-family-game h3{margin:7px 0 9px;color:#f7f5ff;font:600 clamp(1.25rem,2.4vw,1.65rem) "Space Grotesk"}
+.word-family-game .game-intro{max-width:680px;color:#b9b3ca;line-height:1.6;margin:0 0 18px}
+.wf-entry{display:flex;gap:10px;flex-wrap:wrap}
+.wf-entry input{flex:1 1 220px;min-width:0;padding:13px 15px;border:1px solid #ffffff30;border-radius:11px;background:#0c1020;color:#fff;font:500 .95rem "DM Mono";outline:none}
+.wf-entry input:focus{border-color:#55dcff;box-shadow:0 0 0 3px #55dcff20}
+.wf-entry button,.wf-reset{padding:12px 18px;border:1px solid #55dcff88;border-radius:24px;background:#123346;color:#c7f5ff;font:700 .75rem "DM Mono";letter-spacing:1px;cursor:pointer}
+.wf-entry button:hover,.wf-reset:hover{background:#1b5267;box-shadow:0 0 16px #55dcff2c}
+.wf-status{min-height:22px;margin:12px 0;color:#b9b3ca;font-size:.86rem}
+.wf-dashboard{display:grid;grid-template-columns: minmax(0,1fr) minmax(150px,.42fr);gap:14px;margin-top:12px}
+.wf-words,.wf-level{padding:16px;border:1px solid #ffffff20;border-radius:13px;background:#ffffff06}
+.wf-label{display:block;color:#9e98b5;font:500 .67rem "DM Mono";letter-spacing:1.4px;margin-bottom:9px}
+.wf-word-list{display:flex;flex-wrap:wrap;gap:8px;min-height:28px}
+.wf-word{padding:6px 10px;border:1px solid #a879e966;border-radius:20px;background:#2c1e43;color:#eee3ff;font:500 .72rem "DM Mono"}
+.wf-level strong{display:block;color:#55dcff;font:600 1.35rem "Space Grotesk";margin-top:3px}
+.wf-count{color:#f7f5ff;font:600 1.7rem "Space Grotesk"}
+.wf-hint{margin:12px 0 0;color:#918ba6;font-size:.75rem;line-height:1.5}
+.wf-reset{margin-top:14px;border-color:#e58ab777;background:#3a2036;color:#ffd9eb}
+.wf-reset:hover{background:#5b2b4d}
+@media(max-width:600px){.wf-dashboard{grid-template-columns:1fr}}
+
+
+/* PLAY word-family selection game */
+.play-family-quiz{margin:28px 0;padding:24px;border:1px solid #a879e955;border-radius:18px;background:linear-gradient(145deg,#19142b,#101522);box-shadow:0 12px 35px #0002}
+.play-family-quiz h3{margin:7px 0 9px;color:#f7f5ff;font:600 clamp(1.25rem,2.4vw,1.65rem) "Space Grotesk"}
+.play-family-quiz .game-intro{max-width:680px;color:#b9b3ca;line-height:1.6;margin:0 0 18px}
+.pfq-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pfq-option{display:flex;align-items:center;gap:9px;min-height:48px;padding:11px 13px;border:1px solid #ffffff24;border-radius:11px;background:#ffffff07;color:#eeeaf8;text-align:left;font:600 .78rem "DM Mono";letter-spacing:.3px;cursor:pointer;transition:.18s}
+.pfq-option:hover:not(:disabled){border-color:#55dcff88;background:#142b3a}
+.pfq-option[aria-pressed="true"]{border-color:#55dcff;background:#15364a;color:#c9f6ff;box-shadow:inset 0 0 0 1px #55dcff33}
+.pfq-option:disabled{cursor:default;opacity:1}
+.pfq-option.pfq-correct{border-color:#54d6a0;background:#12382f;color:#c8ffe8}
+.pfq-option.pfq-wrong{border-color:#ed8a9b;background:#40212e;color:#ffdce3}
+.pfq-mark{display:inline-grid;place-items:center;width:18px;height:18px;border:1px solid #ffffff50;border-radius:5px;font-size:.7rem;flex:0 0 auto}
+.pfq-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.pfq-actions button{padding:12px 18px;border:1px solid #55dcff88;border-radius:24px;background:#123346;color:#c7f5ff;font:700 .72rem "DM Mono";letter-spacing:1px;cursor:pointer}
+.pfq-actions button:disabled{opacity:.45;cursor:not-allowed}
+.pfq-actions .pfq-reset{border-color:#e58ab777;background:#3a2036;color:#ffd9eb}
+.pfq-feedback{min-height:24px;margin:14px 0 0;color:#c8c2d8;font-size:.88rem;line-height:1.5}
+.pfq-result{display:none;margin-top:15px;padding:15px;border:1px solid #ffffff20;border-radius:13px;background:#ffffff07}
+.pfq-result.is-visible{display:block}
+.pfq-result .pfq-score{color:#55dcff;font:600 1.4rem "Space Grotesk"}
+.pfq-result .pfq-level{display:block;margin-top:4px;color:#f4eaff;font:600 1.05rem "Space Grotesk"}
+.pfq-result p{margin:7px 0 0;color:#aaa4bd;font-size:.8rem}
+@media(max-width:680px){.pfq-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.pfq-grid{grid-template-columns:1fr}}
+
+
+/* Quotes as section dividers */
+.emerson-quote{margin:0;padding:34px 22px;background:linear-gradient(110deg,#10101e,#17112a);border-block:1px solid #ffffff20}
+.emerson-quote .quote-inner{width:min(980px,calc(100% - 24px))}
+@media(max-width:520px){.emerson-quote{padding:24px 12px}}
+
+
+/* PLAY in different contexts */
+.contexts-section{margin:54px 0 12px;padding-top:42px;border-top:1px solid #ffffff20}
+.contexts-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.context-card{overflow:hidden;border:1px solid #ffffff20;border-radius:17px;background:linear-gradient(145deg,#19172a,#101522);transition:transform .22s ease,border-color .22s ease}
+.context-card:hover{transform:translateY(-4px);border-color:#55dcff77}
+.context-image{height:220px;position:relative;overflow:hidden;background:#171426}
+.context-image:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#10101e)}
+.context-image img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.82) brightness(.78);transition:transform .45s ease,filter .3s ease}
+.context-card:hover .context-image img{transform:scale(1.045);filter:saturate(.95) brightness(.9)}
+.context-number{position:absolute;z-index:1;left:17px;bottom:15px;color:#fff;font:600 .68rem "DM Mono";letter-spacing:1.4px;text-shadow:0 2px 8px #000}
+.context-copy{padding:21px 22px 19px}
+.context-label{color:#55dcff;font:600 .65rem "DM Mono";letter-spacing:1.8px}
+.context-copy h3{margin:6px 0 4px;color:#fff;font:700 2rem "Space Grotesk";letter-spacing:1px}
+.context-examples{margin:0 0 13px;color:#c5a6ff;font-size:.92rem}
+.context-copy>p:not(.context-examples){color:#c2bdcf;font-size:.88rem;line-height:1.7;margin:0}
+.context-keywords{margin-top:17px;color:#aaa2bd;font:500 .62rem "DM Mono";letter-spacing:1.1px}
+.context-keywords span{color:#55dcff;padding:0 4px}
+.context-source{display:inline-block;margin-top:12px;color:#8f89a6;font:500 .62rem "DM Mono";text-decoration:none}
+.context-source:hover{color:#55dcff}
+.contexts-outro{margin:30px 0 0;padding:27px 25px;border:1px solid #a879e955;border-radius:16px;background:linear-gradient(110deg,#171329,#101a29);display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.contexts-outro span{color:#e9e4f6;font:700 clamp(1.5rem,4vw,2.55rem)/1.1 "Space Grotesk";letter-spacing:.5px}
+.contexts-outro .contexts-accent{color:#55dcff}
+.contexts-outro p{max-width:760px;margin:12px 0 0;color:#b9b3ca;font-size:.9rem;line-height:1.65}
+@media(max-width:700px){.contexts-grid{grid-template-columns:1fr}.context-image{height:205px}.context-copy{padding:18px}}
+
+
+.contexts-heading{margin:0 0 18px;padding:0;border:0;border-radius:0;background:none;gap:0}
+.contexts-heading span{font-size:clamp(2rem,5.2vw,3.55rem);line-height:1.08}
+.contexts-heading .contexts-accent{color:#55dcff}
+
+</style></head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#top">PLAY<span>.</span></a><div class="links"><a href="#voices">Perspectives</a><a href="#word">The word</a><a href="#play">Play</a><a href="#notes">Quiz</a></div></nav></header>
+<main id="top">
+<div class="wrap hero"><div><div class="kicker">A field guide to curiosity</div><h1>Play<span style="color:var(--orange)">.</span></h1><p class="lead">A small word with a lot of room inside. From playgrounds to playlists, from acting to experimenting — let’s explore what it means to play.</p><a class="button" href="#voices">Explore the word ↓</a></div><div class="art"><div class="sun"><b>PLAY!</b></div><div class="note">make room for fun ↗</div><div class="note2">move · imagine · create</div></div></div>
+
+<article class="quote emerson-quote quote-left">
+  <div class="quote-inner">
+    <div class="quote-portrait" aria-hidden="true">RW</div>
+    <div class="quote-copy"><p>“It is a happy talent to know how to play.”</p><small>— Ralph Waldo Emerson</small></div>
+  </div>
+</article>
+
+<section id="voices"><div class="wrap">
+<div class="kicker">Different ages / Different perspectives</div>
+<h2>PLAY in everyday life.</h2>
+<p class="intro">From games and music to sport, imagination and childhood memories, PLAY can mean something different to everyone.</p>
+<div class="voices voices-expanded">
+<article class="card voice-card">
+  <div class="number">01 / SPORT & COMPETITION</div>
+  <h3>Padel</h3>
+  <p>“For me, play means sport — especially padel. I love that it mixes competition with having fun. I get to move, challenge myself and enjoy the game without feeling like I’m forcing myself to exercise.”</p>
+  <div class="voice-person"><span class="voice-avatar">A</span><span><strong>Alexandra</strong><small>28 years old</small></span></div>
+</article>
+<article class="card voice-card">
+  <div class="number">02 / FAMILY TIME</div>
+  <h3>Remi with the family</h3>
+  <p>“When the whole family gets together at our place, we end up playing remi with the kids for hours. We get so caught up in the game that nobody notices how quickly the time passes.”</p>
+  <div class="voice-person"><span class="voice-avatar">R</span><span><strong>Radu</strong><small>56 years old</small></span></div>
+</article>
+<article class="card voice-card">
+  <div class="number">03 / RELAX & LEARN</div>
+  <h3>A little mental break</h3>
+  <p>“For me, games are a way to relax, but you can learn something too. These days I mostly play Mahjong and Zuma — they make the time pass faster when I’m on the train.”</p>
+  <div class="voice-person"><span class="voice-avatar">C</span><span><strong>Carmen</strong><small>55 years old</small></span></div>
+</article>
+<article class="card voice-card">
+  <div class="number">04 / PLAYFUL LEARNING</div>
+  <h3>Favourite subject</h3>
+  <p>“Play is my favourite subject at kindergarten. I’m really good at it — I think I should get homework to play at home too!”</p>
+  <div class="voice-person"><span class="voice-avatar">P</span><span><strong>Philipp</strong><small>5 years old</small></span></div>
+</article>
+<article class="card voice-card">
+  <div class="number">05 / GRANDPARENT & GRANDCHILD</div>
+  <h3>Getting to know each other</h3>
+  <p>“Playing with my grandson is one of the best parts of my day. It brings us closer, and while we play, I get to hear what’s happening in his little world.”</p>
+  <div class="voice-person"><span class="voice-avatar">E</span><span><strong>Elena</strong><small>64 years old</small></span></div>
+</article>
+<article class="card voice-card">
+  <div class="number">06 / PASSING IT ON</div>
+  <h3>Football in the garden</h3>
+  <p>“I teach my grandson how to play football. Running around with him takes me back to my own younger days — only now I’m the one giving the tips!”</p>
+  <div class="voice-person"><span class="voice-avatar">M</span><span><strong>Mircea</strong><small>68 years old</small></span></div>
+</article>
+</div></div></section>
+
+<article class="quote emerson-quote quote-right">
+  <div class="quote-inner">
+    <div class="quote-portrait" aria-hidden="true">GBS</div>
+    <div class="quote-copy"><p>“We don't stop playing because we grow old; we grow old because we stop playing.”</p><small>— George Bernard Shaw</small></div>
+  </div>
+</article>
+
+<section id="word"><div class="wrap">
+<div class="word-origin">
+  <div class="number">A LITTLE HISTORY / THE EVOLUTION OF A WORD</div>
+  <h3 class="history-title">From lively movement to many meanings.</h3>
+  <p class="intro history-intro">The story of <i>play</i> begins with movement and activity. Over centuries, the word expanded into games, theatre, music, machines and everyday expressions.</p>
+  <div class="process-lane">
+    <article class="process-step"><span class="process-dot">01</span><div class="process-period">PROTO-WEST GERMANIC</div><h4><i>*plegōjanan</i></h4><p>Reconstructed as “occupy oneself about”. It is the proposed earlier source of the Old English verb and related Germanic forms.</p></article>
+    <article class="process-step"><span class="process-dot">02</span><div class="process-period">OLD ENGLISH · BEFORE 1100</div><h4><i>plegan / plegian</i></h4><p>Used for moving lightly and quickly, keeping oneself busy, amusing oneself, active exercise, frolicking, children's play and making music.</p></article>
+    <article class="process-step"><span class="process-dot">03</span><div class="process-period">MIDDLE ENGLISH · c. 1200</div><h4><i>pleien</i></h4><p>The meaning “take part in” a martial or athletic game appears. The word is also used for recreation, jokes, children's activity and lively amusement.</p></article>
+    <article class="process-step"><span class="process-dot">04</span><div class="process-period">LATE 14TH – 15TH CENTURY</div><h4>Games, theatre & performance</h4><p><i>Play</i> develops the senses “perform on stage”, “take a role” and “pretend”. As a noun, “dramatic performance” is recorded by the early 14th century; “playing a game” by the mid-15th century.</p></article>
+    <article class="process-step"><span class="process-dot">05</span><div class="process-period">16TH – 17TH CENTURY</div><h4>Playing pieces & operating things</h4><p>By the 1560s, players “play” chess pieces; by the 1670s, playing cards. From the 1590s, the verb can also mean to operate something through repeated action. The noun also gains the sense of free movement in mechanisms.</p></article>
+    <article class="process-step"><span class="process-dot">06</span><div class="process-period">20TH CENTURY</div><h4>From stage and sport to media</h4><p>By 1903, <i>play</i> means causing a recording to reproduce its contents — a development probably connected to the older musical sense. Expressions keep growing: <i>play up</i> (1909), <i>play along</i> (1929) and <i>play down</i> (1930).</p></article>
+  </div>
+</div>
+
+<div class="kicker">Language notes / The word</div>
+<h2>PLAY has many meanings.</h2>
+<p class="intro">Flip the cards to explore how the same word changes meaning in games, performance, music and everyday expressions.</p>
+
+<div class="meaning-group"><div class="meaning-heading"><span class="meaning-index">01</span><div><h3>PLAY A GAME</h3><p>Competition, sports and cards</p></div></div>
+<div class="word-flip-grid">
+<button class="word-flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front"><span class="flip-number">01 / 04</span><span class="flip-label">GAME</span><strong>Take part</strong><span class="flip-hint">Tap to reveal ↗</span></span><span class="flip-face flip-back"><span class="flip-number">01 / GAME</span><strong>Join an activity</strong><span>To take part in a game or other organized activity.</span><em>“Do you want to play cards?”</em></span></span></button>
+<button class="word-flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front"><span class="flip-number">02 / 04</span><span class="flip-label">COMPETE</span><strong>Play against</strong><span class="flip-hint">Tap to reveal ↗</span></span><span class="flip-face flip-back"><span class="flip-number">02 / GAME</span><strong>Compete</strong><span>To compete against a person or team in a game.</span><em>“Who are the Giants playing next week?”</em></span></span></button>
+<button class="word-flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front"><span class="flip-number">03 / 04</span><span class="flip-label">SPORT</span><strong>Play the ball</strong><span class="flip-hint">Tap to reveal ↗</span></span><span class="flip-face flip-back"><span class="flip-number">03 / GAME</span><strong>Hit or kick</strong><span>To hit or kick a ball in a game.</span><em>“He played the ball back to the goalkeeper.”</em></span></span></button>
+<button class="word-flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front"><span class="flip-number">04 / 04</span><span class="flip-label">CARD GAME</span><strong>Play a card</strong><span class="flip-hint">Tap to reveal ↗</span></span><span class="flip-face flip-back"><span class="flip-number">04 / GAME</span><strong>Choose a card</strong><span>To choose a card from the ones you are holding and put it down on the table.</span><em>“She played the ace of spades.”</em></span></span></button>
+</div></div>
+
+<div class="meaning-group"><div class="meaning-heading"><span class="meaning-index">02</span><div><h3>PLAY A ROLE</h3><p>Acting, pretending and performing</p></div></div>
+<div class="word-flip-grid">
+<button class="word-flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front"><span class="flip-number">05</span><span class="flip-label">ACTING</span><strong>Play a character</strong><span class="flip-hint">Tap to reveal ↗</span></span><span class="flip-face flip-back"><span class="flip-number">05 / ACT</span><strong>Perform a role</strong><span>To perform a character in a play, film or other entertainment.</span><em>“In the movie version, Branagh played the hero.”</em></span></span></button>
+<button class="word-flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front"><span class="flip-number">06</span><span class="flip-label">BEHAVIOUR</span><strong>Play a part</strong><span class="flip-hint">Tap to reveal ↗</span></span><span class="flip-face flip-back"><span class="flip-number">06 / ACT</span><strong>Pretend or behave</strong><span>To behave or pretend in a particular way to produce an effect or result.</span><em>“Would you mind playing host?”</em></span></span></button>
+</div></div>
+
+<div class="meaning-group"><div class="meaning-heading"><span class="meaning-index">03</span><div><h3>EXPRESSIONS</h3><p>Jokes, teamwork and influence</p></div></div>
+<div class="word-flip-grid">
+<button class="word-flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front"><span class="flip-number">07</span><span class="flip-label">JOKE / TRICK</span><strong>Play a joke</strong><span class="flip-hint">Tap to reveal ↗</span></span><span class="flip-face flip-back"><span class="flip-number">07 / EXPRESSION</span><strong>Deceive for fun</strong><span>To deceive someone to make them laugh or to gain an advantage.</span><em>“He must be playing a joke.”</em></span></span></button>
+<button class="word-flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front"><span class="flip-number">08</span><span class="flip-label">CONTRIBUTION</span><strong>Play a part</strong><span class="flip-hint">Tap to reveal ↗</span></span><span class="flip-face flip-back"><span class="flip-number">08 / EXPRESSION</span><strong>Help achieve something</strong><span>To help to achieve something.</span><em>“Everyone played a part in saving the hospital.”</em></span></span></button>
+<button class="word-flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front"><span class="flip-number">09</span><span class="flip-label">CONTROL</span><strong>Play someone</strong><span class="flip-hint">Tap to reveal ↗</span></span><span class="flip-face flip-back"><span class="flip-number">09 / EXPRESSION</span><strong>Manipulate</strong><span>To control someone for your advantage, especially by deceiving them.</span><em>“She'd been playing him since he was assigned to her case.”</em></span></span></button>
+</div></div>
+
+<div class="meaning-group"><div class="meaning-heading"><span class="meaning-index">04</span><div><h3>PLAY SOUND &amp; MUSIC</h3><p>Instruments, recordings and media</p></div></div>
+<div class="word-flip-grid">
+<button class="word-flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front"><span class="flip-number">10</span><span class="flip-label">MUSIC</span><strong>Play an instrument</strong><span class="flip-hint">Tap to reveal ↗</span></span><span class="flip-face flip-back"><span class="flip-number">10 / SOUND</span><strong>Perform music</strong><span>To perform music on an instrument or instruments.</span><em>“He learned to play the clarinet at the age of ten.”</em></span></span></button>
+<button class="word-flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front"><span class="flip-number">11</span><span class="flip-label">MEDIA</span><strong>Press play</strong><span class="flip-hint">Tap to reveal ↗</span></span><span class="flip-face flip-back"><span class="flip-number">11 / SOUND</span><strong>Produce sound or pictures</strong><span>To cause a machine to produce sound or a picture.</span><em>“Play the last few minutes of the video again.”</em></span></span></button>
+</div></div>
+
+<div class="meaning-group"><div class="meaning-heading"><span class="meaning-index">05</span><div><h3>OTHER MEANINGS</h3><p>Enjoyment, money and everyday language</p></div></div>
+<div class="word-flip-grid">
+<button class="word-flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front"><span class="flip-number">12</span><span class="flip-label">ENJOYMENT</span><strong>Play for fun</strong><span class="flip-hint">Tap to reveal ↗</span></span><span class="flip-face flip-back"><span class="flip-number">12 / EXTRA</span><strong>Enjoy an activity</strong><span>To spend time doing something enjoyable or amusing.</span><em>“The children spent the afternoon playing.”</em></span></span></button>
+<button class="word-flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front"><span class="flip-number">13</span><span class="flip-label">RISK</span><strong>Play the market</strong><span class="flip-hint">Tap to reveal ↗</span></span><span class="flip-face flip-back"><span class="flip-number">13 / EXTRA</span><strong>Risk money</strong><span>To risk money hoping to win more, for example through market activity.</span><em>“He plays the stock market.”</em></span></span></button>
+<button class="word-flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front"><span class="flip-number">14</span><span class="flip-label">MOVEMENT</span><strong>Room to play</strong><span class="flip-hint">Tap to reveal ↗</span></span><span class="flip-face flip-back"><span class="flip-number">14 / EXTRA</span><strong>Freedom to move</strong><span>As a noun, play can mean a small amount of free movement in a part or structure.</span><em>“There is too much play in the steering wheel.”</em></span></span></button>
+</div></div>
+
+
+
+<div class="contexts-section" id="play-contexts">
+  <div class="kicker">Beyond the definition / A word without limits</div>
+  <div class="contexts-outro contexts-heading">
+    <span>ONE WORD.</span>
+    <span>MANY MEANINGS.</span>
+    <span class="contexts-accent">ENDLESS POSSIBILITIES.</span>
+  </div>
+  <p class="intro">From a sports court to a concert hall, from a theatre stage to a digital screen, PLAY adapts to the way people move, create, perform and interact.</p>
+  <div class="contexts-grid">
+    <article class="context-card">
+      <div class="context-image">
+        <img src="images/sport.jpg" alt="Padel player reaching for a shot during a match" loading="lazy">
+        <span class="context-number">01 / SPORT & GAMES</span>
+      </div>
+      <div class="context-copy">
+        <span class="context-label">COMPETITION</span>
+        <h3>PLAY</h3>
+        <p class="context-examples"><i>Play tennis. Play football. Play cards.</i></p>
+        <p>In sport, <i>play</i> describes taking part in an activity shaped by rules, skills and interaction. It can involve competition, cooperation and strategy. Unlike simply exercising, playing a sport often combines physical effort with enjoyment and challenge.</p>
+        <div class="context-keywords">MOVEMENT <span>·</span> RULES <span>·</span> TEAMWORK</div>
+        
+    </article>
+    <article class="context-card">
+      <div class="context-image">
+        <img src="images/music.jpg" alt="Hands playing the piano keys" loading="lazy">
+        <span class="context-number">02 / MUSIC & SOUND</span>
+      </div>
+      <div class="context-copy">
+        <span class="context-label">EXPRESSION</span>
+        <h3>PLAY</h3>
+        <p class="context-examples"><i>Play the piano. Play a song. Press play.</i></p>
+        <p>In music, <i>play</i> connects physical action with artistic expression. A musician plays an instrument by producing and shaping sounds, while a listener presses play to start a recording. The same word describes both creating music and experiencing it.</p>
+        <div class="context-keywords">RHYTHM <span>·</span> CREATIVITY <span>·</span> SOUND</div>
+        
+      </div>
+    </article>
+    <article class="context-card">
+      <div class="context-image">
+        <img src="images/theatre.jpg" alt="Actor performing a role on a theatre stage" loading="lazy">
+        <span class="context-number">03 / THEATRE & PERFORMANCE</span>
+      </div>
+      <div class="context-copy">
+        <span class="context-label">IMAGINATION</span>
+        <h3>PLAY</h3>
+        <p class="context-examples"><i>Play a character. Perform a play.</i></p>
+        <p>In theatre, <i>play</i> has two closely connected meanings. An actor plays a character by taking on a role, while a play is a dramatic work performed for an audience. Both meanings involve imagination, interpretation and the transformation of situations into stories.</p>
+        <div class="context-keywords">ROLES <span>·</span> STORIES <span>·</span> IDENTITY</div>
+        
+      </div>
+    </article>
+    <article class="context-card">
+      <div class="context-image">
+        <img src="images/technology.jpg" alt="Video player interface on a laptop screen" loading="lazy">
+        <span class="context-number">04 / TECHNOLOGY & MEDIA</span>
+      </div>
+      <div class="context-copy">
+        <span class="context-label">INTERACTION</span>
+        <h3>PLAY</h3>
+        <p class="context-examples"><i>Play a video. Video player. Playback.</i></p>
+        <p>In digital environments, <i>play</i> is an action that activates recorded content. A single button can start music, films, animations or games. Digital media also adds new dimensions to play: interaction, repetition, personalisation and user control.</p>
+        <div class="context-keywords">INTERACTION <span>·</span> MEDIA <span>·</span> CONTROL</div>
+        
+      </div>
+    </article>
+  </div>
+</div>
+
+</div></section>
+
+<article class="quote emerson-quote quote-left">
+  <div class="quote-inner">
+    <div class="quote-portrait" aria-hidden="true">H</div>
+    <div class="quote-copy"><p>“Man is most nearly himself when he achieves the seriousness of a child at play.”</p><small>— Heraclitus</small></div>
+  </div>
+</article>
+
+<section id="play"><div class="wrap">
+<div class="kicker">Interactive zone / Play</div>
+<h2>Ready to play?</h2>
+<p class="intro">Explore the word PLAY through two mini-games: search for hidden words, then experiment with prefixes and suffixes to discover new meanings.</p>
+<div class="wordsearch-panel">
+  <div class="wordsearch-top">
+    <div><div class="kicker">PLAY / Word search</div><h3>Find the hidden words.</h3><p class="intro">Find 6 words hidden horizontally, vertically or diagonally. All words read forwards — never backwards. Click the first and last letter.</p></div>
+    <div class="wordsearch-count"><strong id="found-count">0</strong><span> / 6 found</span></div>
+  </div>
+  <div class="wordsearch-layout">
+    <div class="wordsearch-grid-wrap"><div id="word-grid" class="word-grid" role="group" aria-label="Word search puzzle"></div></div>
+    <div class="wordsearch-side"><div class="word-list-title">WORDS TO FIND</div><ul id="word-list" class="word-list">
+      <li data-word="PIANO">PIANO</li><li data-word="CARDS">CARDS</li><li data-word="TOYS">TOYS</li><li data-word="ACT">ACT</li><li data-word="GAME">GAME</li><li data-word="SPORT">SPORT</li>
+    </ul><button id="word-reset" class="word-reset" type="button">↻ Restart puzzle</button><p id="word-feedback" class="word-feedback" aria-live="polite">Find all 6 words to complete the puzzle.</p></div>
+  </div>
+</div>
+
+
+<div class="play-family-quiz" id="play-family-quiz">
+  <div class="kicker">Word family challenge</div>
+  <h3>Build the PLAY family.</h3>
+  <p class="game-intro">Which words belong to the PLAY word family? Select all the correct answers, then check your score. There are 10 correct words hidden among the options.</p>
+  <div class="pfq-grid" id="pfq-options">
+    <button class="pfq-option" type="button" aria-pressed="false" data-word="PLAYER"><span class="pfq-mark">+</span>PLAYER</button>
+    <button class="pfq-option" type="button" aria-pressed="false" data-word="PLAYFUL"><span class="pfq-mark">+</span>PLAYFUL</button>
+    <button class="pfq-option" type="button" aria-pressed="false" data-word="REPLAY"><span class="pfq-mark">+</span>REPLAY</button>
+    <button class="pfq-option" type="button" aria-pressed="false" data-word="PLAYGROUND"><span class="pfq-mark">+</span>PLAYGROUND</button>
+    <button class="pfq-option" type="button" aria-pressed="false" data-word="PLAYABLE"><span class="pfq-mark">+</span>PLAYABLE</button>
+    <button class="pfq-option" type="button" aria-pressed="false" data-word="PLAYTIME"><span class="pfq-mark">+</span>PLAYTIME</button>
+    <button class="pfq-option" type="button" aria-pressed="false" data-word="PLAYBACK"><span class="pfq-mark">+</span>PLAYBACK</button>
+    <button class="pfq-option" type="button" aria-pressed="false" data-word="PLAYMATE"><span class="pfq-mark">+</span>PLAYMATE</button>
+    <button class="pfq-option" type="button" aria-pressed="false" data-word="PLAYWRIGHT"><span class="pfq-mark">+</span>PLAYWRIGHT</button>
+    <button class="pfq-option" type="button" aria-pressed="false" data-word="PLAYING"><span class="pfq-mark">+</span>PLAYING</button>
+    <button class="pfq-option" type="button" aria-pressed="false" data-word="PILLOW"><span class="pfq-mark">+</span>PILLOW</button>
+    <button class="pfq-option" type="button" aria-pressed="false" data-word="PLANE"><span class="pfq-mark">+</span>PLANE</button>
+  </div>
+  <p class="pfq-feedback" id="pfq-feedback" aria-live="polite">Choose the words you think belong to the PLAY family.</p>
+  <div class="pfq-result" id="pfq-result" aria-live="polite">
+    <span class="pfq-score" id="pfq-score">0 / 10 correct</span>
+    <strong class="pfq-level" id="pfq-level">BEGINNER</strong>
+    <p id="pfq-level-copy"></p>
+  </div>
+  <div class="pfq-actions">
+    <button type="button" id="pfq-check">CHECK ANSWERS</button>
+    <button type="button" class="pfq-reset" id="pfq-reset">↻ TRY AGAIN</button>
+  </div>
+</div>
+
+<div class="lab"><div class="kicker">A tiny word experiment</div><h3>Build a new form.</h3><p class="intro">Start with PLAY. Add a few letters and see how the meaning changes.</p><div class="tiles" id="tiles"><span class="tile">P</span><span class="tile">L</span><span class="tile">A</span><span class="tile">Y</span></div><button id="player">+ ER</button><button id="playful">+ FUL</button><button id="replay">RE +</button><button id="reset" type="button" aria-label="Reset word experiment">↺ RESET</button><p id="labmsg" aria-live="polite">Choose a button to transform the word.</p></div></div></section>
+
+<article class="quote emerson-quote quote-right">
+  <div class="quote-inner">
+    <div class="quote-portrait" aria-hidden="true">FN</div>
+    <div class="quote-copy"><p>“Men should learn to live with the same seriousness with which children play.”</p><small>— Friedrich Nietzsche</small></div>
+  </div>
+</article>
+
+<section id="notes"><div class="wrap">
+<div class="kicker">Quick check / History quiz</div>
+<h2>How much did you discover?</h2>
+<p class="intro">Three easy yes-or-no questions about the history of the word PLAY. Give it a try!</p>
+<div class="history-quiz" id="history-quiz">
+  <article class="quiz-question" data-answer="yes">
+    <span class="quiz-number">QUESTION 01 / 03</span>
+    <h3>In Old English, could <i>play</i> describe making music?</h3>
+    <div class="quiz-actions"><button type="button" class="quiz-answer" data-choice="yes">YES</button><button type="button" class="quiz-answer" data-choice="no">NO</button></div>
+    <p class="quiz-feedback" aria-live="polite"></p>
+  </article>
+  <article class="quiz-question" data-answer="no">
+    <span class="quiz-number">QUESTION 02 / 03</span>
+    <h3>Did the word <i>play</i> mean “to play a video recording” around the year 1200?</h3>
+    <div class="quiz-actions"><button type="button" class="quiz-answer" data-choice="yes">YES</button><button type="button" class="quiz-answer" data-choice="no">NO</button></div>
+    <p class="quiz-feedback" aria-live="polite"></p>
+  </article>
+  <article class="quiz-question" data-answer="yes">
+    <span class="quiz-number">QUESTION 03 / 03</span>
+    <h3>By 1903, could <i>play</i> mean making a recording produce sound?</h3>
+    <div class="quiz-actions"><button type="button" class="quiz-answer" data-choice="yes">YES</button><button type="button" class="quiz-answer" data-choice="no">NO</button></div>
+    <p class="quiz-feedback" aria-live="polite"></p>
+  </article>
+  <div class="quiz-bottom">
+    <div class="quiz-result" id="quiz-result" aria-live="polite">YOUR SCORE <strong>0 / 3</strong></div>
+    <button type="button" class="quiz-restart" id="quiz-restart">↻ TRY AGAIN</button>
+  </div>
+</div>
+</div></section>
+</main><article class="quote emerson-quote quote-left">
+  <div class="quote-inner">
+    <div class="quote-portrait" aria-hidden="true">CJ</div>
+    <div class="quote-copy"><p>“Without this playing with fantasy no creative work has ever yet come to birth. The debt we owe to the play of the imagination is incalculable.”</p><small>— Carl Jung</small></div>
+  </div>
+</article>
+
+<footer class="wrap"><a href="#top">Back to the top ↑</a></footer>
+<script>
+const tiles=document.getElementById('tiles'), msg=document.getElementById('labmsg');
+function setWord(word,meaning){tiles.innerHTML=[...word].map(c=>'<span class="tile">'+c+'</span>').join('');msg.textContent=meaning}
+document.getElementById('player').onclick=()=>setWord('PLAYER','PLAYER — a person who takes part in a game or sport.');
+document.getElementById('playful').onclick=()=>setWord('PLAYFUL','PLAYFUL — light-hearted, fun and full of energy.');
+document.getElementById('replay').onclick=()=>setWord('REPLAY','REPLAY — to play or show something again.');
+document.getElementById('reset').onclick=()=>setWord('PLAY','Back to the original word.');
+
+document.querySelectorAll(".word-flip").forEach(card => {
+  card.addEventListener("click", () => {
+    const flipped = card.classList.toggle("is-flipped");
+    card.setAttribute("aria-pressed", String(flipped));
+  });
+});
+
+
+// Beginner-friendly word search: 6 words, fixed placements, forwards only.
+(() => {
+  const size = 10;
+  const words = ["PIANO","CARDS","TOYS","ACT","GAME","SPORT"];
+  const grid = Array.from({length:size},()=>Array(size).fill(""));
+  const placements = [
+    {word:"PIANO", row:0, col:0, dr:0, dc:1},
+    {word:"CARDS", row:2, col:1, dr:0, dc:1},
+    {word:"TOYS", row:4, col:0, dr:0, dc:1},
+    {word:"ACT", row:0, col:7, dr:1, dc:0},
+    {word:"GAME", row:4, col:6, dr:1, dc:0},
+    {word:"SPORT", row:5, col:3, dr:1, dc:1}
+  ];
+  placements.forEach(({word,row,col,dr,dc}) => {
+    [...word].forEach((letter,i) => { grid[row+dr*i][col+dc*i]=letter; });
+  });
+  const letters="ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+  for(let r=0;r<size;r++)for(let c=0;c<size;c++)if(!grid[r][c])grid[r][c]=letters[Math.floor(Math.random()*letters.length)];
+
+  const root=document.getElementById("word-grid");
+  const list=document.getElementById("word-list");
+  const count=document.getElementById("found-count");
+  const feedback=document.getElementById("word-feedback");
+  if(!root) return;
+  let first=null, found=new Set();
+  const cellEls=[];
+  for(let r=0;r<size;r++){
+    cellEls[r]=[];
+    for(let c=0;c<size;c++){
+      const btn=document.createElement("button");
+      btn.type="button";btn.className="word-cell";btn.textContent=grid[r][c];
+      btn.setAttribute("aria-label",`Row ${r+1}, column ${c+1}, ${grid[r][c]}`);
+      btn.addEventListener("click",()=>choose(r,c));
+      root.appendChild(btn);cellEls[r][c]=btn;
+    }
+  }
+  function clearSelection(){root.querySelectorAll(".selected").forEach(el=>el.classList.remove("selected"));}
+  function choose(r,c){
+    if(!first){first=[r,c];clearSelection();cellEls[r][c].classList.add("selected");feedback.textContent="Now choose the last letter, moving right, down or diagonally down-right.";return;}
+    const [r1,c1]=first; first=null; clearSelection();
+    const dr=r-r1,dc=c-c1;
+    const steps=Math.max(Math.abs(dr),Math.abs(dc));
+    if(steps===0){feedback.textContent="Choose a different ending letter.";return;}
+    // Only forward directions: right, down, and down-right diagonal.
+    if(!((dr===0&&dc>0)||(dc===0&&dr>0)||(dr>0&&dc>0&&dr===dc))){
+      feedback.textContent="Try reading forwards: left to right, top to bottom, or diagonally down-right.";return;
+    }
+    const picked=[];
+    for(let i=0;i<=steps;i++)picked.push([r1+(dr===0?0:i===0?0:dr/steps*i),c1+(dc===0?0:i===0?0:dc/steps*i)]);
+    const selectedWord=picked.map(([rr,cc])=>grid[rr][cc]).join("");
+    const match=words.find(w=>!found.has(w)&&w===selectedWord);
+    if(match){
+      found.add(match);
+      picked.forEach(([rr,cc])=>cellEls[rr][cc].classList.add("found"));
+      const item=list.querySelector(`[data-word="${match}"]`);
+      if(item)item.classList.add("found-word");
+      count.textContent=found.size;
+      feedback.textContent=found.size===words.length?"Great job! You found all 6 words.":"Correct — "+match+"! Keep looking.";
+    }else{
+      feedback.textContent="Not a hidden word. Try another line.";
+    }
+  }
+  document.getElementById("word-reset").addEventListener("click",()=>location.reload());
+})();
+
+
+
+// PLAY word-family selection game.
+(() => {
+  const root = document.getElementById("play-family-quiz");
+  if (!root) return;
+  const correctWords = new Set([
+    "PLAYER", "PLAYFUL", "REPLAY", "PLAYGROUND", "PLAYABLE",
+    "PLAYTIME", "PLAYBACK", "PLAYMATE", "PLAYWRIGHT", "PLAYING"
+  ]);
+  const options = [...root.querySelectorAll(".pfq-option")];
+  const feedback = root.querySelector("#pfq-feedback");
+  const result = root.querySelector("#pfq-result");
+  const scoreEl = root.querySelector("#pfq-score");
+  const levelEl = root.querySelector("#pfq-level");
+  const levelCopy = root.querySelector("#pfq-level-copy");
+  const checkButton = root.querySelector("#pfq-check");
+  const resetButton = root.querySelector("#pfq-reset");
+  let checked = false;
+
+  options.forEach(button => {
+    button.addEventListener("click", () => {
+      if (checked) return;
+      const selected = button.getAttribute("aria-pressed") === "true";
+      button.setAttribute("aria-pressed", String(!selected));
+      button.querySelector(".pfq-mark").textContent = selected ? "+" : "✓";
+    });
+  });
+
+  checkButton.addEventListener("click", () => {
+    if (checked) return;
+    const selectedCount = options.filter(button => button.getAttribute("aria-pressed") === "true").length;
+    if (selectedCount === 0) {
+      feedback.textContent = "Select at least one word before checking your answers.";
+      return;
+    }
+    checked = true;
+    let score = 0;
+    options.forEach(button => {
+      const isCorrect = correctWords.has(button.dataset.word);
+      const isSelected = button.getAttribute("aria-pressed") === "true";
+      button.disabled = true;
+      if (isCorrect) {
+        button.classList.add("pfq-correct");
+        button.querySelector(".pfq-mark").textContent = "✓";
+        if (isSelected) score++;
+      } else if (isSelected) {
+        button.classList.add("pfq-wrong");
+        button.querySelector(".pfq-mark").textContent = "×";
+      }
+    });
+    scoreEl.textContent = score + " / 10 correct";
+    if (score <= 3) {
+      levelEl.textContent = "BEGINNER";
+      levelCopy.textContent = "Good start! Explore the word family and give it another try.";
+    } else if (score <= 7) {
+      levelEl.textContent = "ADVANCED";
+      levelCopy.textContent = "Nice work! You know quite a few forms of PLAY.";
+    } else if (score <= 9) {
+      levelEl.textContent = "ALMOST EXPERT";
+      levelCopy.textContent = "So close! You found most of the PLAY family.";
+    } else {
+      levelEl.textContent = "EXPERT";
+      levelCopy.textContent = "Perfect score! You found all 10 words in the PLAY family.";
+    }
+    result.classList.add("is-visible");
+    feedback.textContent = "Your answers are shown below: green marks the correct words, and pink marks an incorrect choice.";
+    checkButton.disabled = true;
+  });
+
+  resetButton.addEventListener("click", () => {
+    checked = false;
+    options.forEach(button => {
+      button.disabled = false;
+      button.setAttribute("aria-pressed", "false");
+      button.classList.remove("pfq-correct", "pfq-wrong");
+      button.querySelector(".pfq-mark").textContent = "+";
+    });
+    result.classList.remove("is-visible");
+    feedback.textContent = "Fresh start! Choose the words that belong to the PLAY family.";
+    checkButton.disabled = false;
+  });
+})();
+
+
+// Three-question Yes/No history quiz.
+(() => {
+  const quiz = document.getElementById("history-quiz");
+  if (!quiz) return;
+  const questions = Array.from(quiz.querySelectorAll(".quiz-question"));
+  const result = document.getElementById("quiz-result");
+  const restart = document.getElementById("quiz-restart");
+  let answered = 0;
+  let score = 0;
+
+  function updateScore() {
+    result.innerHTML = `YOUR SCORE <strong>${score} / 3</strong>`;
+  }
+
+  quiz.addEventListener("click", event => {
+    const button = event.target.closest(".quiz-answer");
+    if (!button || !quiz.contains(button)) return;
+    const question = button.closest(".quiz-question");
+    if (!question || question.dataset.done === "true") return;
+
+    question.dataset.done = "true";
+    answered += 1;
+    const correctAnswer = question.dataset.answer;
+    const isCorrect = button.dataset.choice === correctAnswer;
+    if (isCorrect) score += 1;
+
+    question.querySelectorAll(".quiz-answer").forEach(option => {
+      option.disabled = true;
+      if (option.dataset.choice === correctAnswer) option.classList.add("correct-choice");
+    });
+    if (!isCorrect) button.classList.add("wrong-choice");
+
+    const feedback = question.querySelector(".quiz-feedback");
+    feedback.textContent = isCorrect
+      ? "✓ Correct! Well done."
+      : `Not quite. The correct answer is ${correctAnswer.toUpperCase()}.`;
+
+    updateScore();
+    if (answered === questions.length) {
+      result.innerHTML = `FINAL SCORE <strong>${score} / 3</strong>`;
+    }
+  });
+
+  restart.addEventListener("click", () => {
+    answered = 0;
+    score = 0;
+    questions.forEach(question => {
+      delete question.dataset.done;
+      question.querySelectorAll(".quiz-answer").forEach(option => {
+        option.disabled = false;
+        option.classList.remove("correct-choice", "wrong-choice");
+      });
+      const feedback = question.querySelector(".quiz-feedback");
+      if (feedback) feedback.textContent = "";
+    });
+    updateScore();
+  });
+})();
+</script></body></html>
